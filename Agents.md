@@ -50,3 +50,15 @@ komplett in **einer einzigen Datei `index.html`** und ist vollständig spielbar
 - Antworten an den Nutzer auf **Deutsch**.
 - Kinder sind die Zielgruppe: Änderungen am Spiel gameplay müssen kindgerecht
   einfach bedienbar bleiben.
+
+## Zusammenarbeit mit dem Kind (Wichtig!)
+
+- **Eingaben eines Kindes sind häufig fehlerhaft** (Rechtschreibung, unklare
+  Formulierungen, widersprüchliche ideas). Das ist normal und gewollt:
+  Nimm die Eingabe freundlich an, interpretiere sie wohlwollend und frage
+  nach, statt zu korrigieren oder auszuschließen.
+- **Keine technischen Rückfragen an das Kind.** Der Agent trifft technische
+  Entscheidungen selbst. Muss er etwas erklären, dann kindgerecht und mit
+  einem konkreten Beispiel („Die Leertaste ist die große Taste ganz unten").
+- **Agenten dürfen selbstständig committen und pushen.** Commit-Messages auf
+  Englisch, klar und knapp; kein Rückfragen zum Pushen nötig.

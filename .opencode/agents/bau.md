@@ -36,4 +36,5 @@ Spielspecs in Code um. Lies zuerst `Agents.md`, `README.md`,
 1. `<script>`-Block aus `index.html` extrahieren → `node --check`.
 2. Im Browser beide Levels durchspielen (falls Playwright verfügbar:
    Full-Playthrough mit INV-STOMP-Check, Ziel 0 Konsolen-Fehler).
-3. Commit auf Englisch; **nicht pushen** ohne Rückfrage.
+3. **Selbstständig committen und pushen** (Commit-Message auf Englisch,
+   klar und knapp; kein Rückfragen zum Pushen nötig – siehe `Agents.md`).
