@@ -4,8 +4,11 @@ Stand: 20.12.2026 — Spiel vollständig spielbar, beide Levels getestet.
 
 ## Überblick
 
-- Browsergame in **einer einzigen Datei** `index.html` (HTML + CSS + Canvas + JavaScript).
-- **Keine Abhängigkeiten**, kein Build-Schritt — Datei einfach im Browser öffnen.
+- Browsergame in `index.html` (HTML + CSS + Canvas + JavaScript), einfach im
+  Browser zu öffnen und leicht als GitHub Page o. Ä. hostbar.
+- **Hinweis:** Das frühere Single-File-Prinzip ist aufgehoben – der AI-Agent
+  ist für die technische Architektur verantwortlich (siehe `Agents.md`).
+  Aktuell liegt das Spiel aber weiterhin komplett in `index.html`.
 - Alle Sounds werden per Web-Audio synthetisiert (keine Audiodateien).
 - interne Auflösung 960×540, Boden bei y=492.
 

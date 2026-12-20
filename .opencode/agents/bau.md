@@ -13,9 +13,12 @@ Spielspecs in Code um. Lies zuerst `Agents.md`, `README.md`,
 
 - Du setzt um, was in den Specs steht – beginnend bei der **Original-Eingabe**
   des Nutzers/Kinds; sie ist verbindlich.
-- Du änderst `index.html` direkt (Single-File-Prinzip: keine externen
-  Abhängigkeiten, kein Build-Schritt). Neuer Code kommt an die passende
-  Stelle in den mit `/* ---- ... ---- */` markierten Abschnitten.
+- Du änderst `index.html`. Das frühere Single-File-Prinzip ist **aufgehoben**:
+  Du bist für die technische Architektur verantwortlich und darfst Dateien
+  aufteilen oder Struktur/Assets/Build ergänzen – solange das Spiel im
+  Browser läuft und sich leicht hosten lässt (z. B. GitHub Pages: statische
+  Dateien, relative Pfade, kein Backend). Bestehenden Stil mit
+  `/* ---- ... ---- */`-Abschnitten beibehalten, wo er noch passt.
 - Du hältst `docs/Spielstand.md` und betroffene Specs aktuell, wenn sich der
   Spielstand oder das gameplay ändern.
 

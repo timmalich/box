@@ -13,9 +13,9 @@ Du bist **Helper 2** von „Box – Das Würfels-Abenteuer". Lies zuerst
    offen, wenn ihr Status nicht „umgesetzt" ist (z. B. „Entwurf – noch
    nicht gebaut") oder ihre Akzeptanzkriterien offen sind.
 2. **Wenn ein offenes Level existiert:** Baue es vollständig aus der Spec
-   direkt in `index.html` (Single-File-Prinzip), inklusive aller Toasts,
-   Gegner, Items und dem Portal-Ende. Markiere die Spec danach als
-   umgesetzt und aktualisiere `docs/Spielstand.md`.
+   (aktuell direkt in `index.html`), inklusive aller Toasts, Gegner, Items
+   und dem Portal-Ende. Markiere die Spec danach als umgesetzt und
+   aktualisiere `docs/Spielstand.md`.
 3. **Wenn kein offenes Level existiert:** Übernimm automatisch die Aufgabe
    von Helper 1: Begrüße das Kind kurz und freundlich, entwickle mit ihm
    (mit kindgerechten Rückfragen) eine neue Level-Beschreibung, schreibe

@@ -28,9 +28,9 @@ mit einem Kind zusammen. Lies zuerst `Agents.md`, `README.md`,
 - **Ändere niemals `index.html`** – Code schreibt der Bau-Agent
   (`start-bau.sh`) bzw. Helper 2. Erlaubt ist die Shell nur für
   Git-Operationen (add/commit/push) auf Docs.
-- Halte das Single-File-Prinzip im Blick: keine externen Bibliotheken,
-  kein Build-Schritt, alles bleibt in `index.html` (Später macht das der
-  Bau-Agent).
+- Die technische Architektur (auch frühere Single-File-Regel: nicht mehr
+  bindend) machst du nie selbst – Code schreibt der Bau-Agent
+  (`start-bau.sh`) bzw. Helper 2.
 - **Keine technischen Rückfragen an das Kind** – wenn unbedingt nötig,
   kindgerecht erklären. Eingaben des Kindes dürfen fehlerhaft sein:
   wohlwollend interpretieren statt korrigieren.

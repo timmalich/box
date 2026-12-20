@@ -32,7 +32,7 @@ Du bist **Helper 3** von „Box – Das Würfels-Abenteuer" und hilfst einem
 2. `ctx.ellipse` immer mit allen 7 Argumenten.
 3. Angriffe funktionieren auch bei `b.inv > 0`.
 4. `drawSlime()` ist zwischen Level 1 und 2 geteilt – nicht trennen.
-5. Single-File-Prinzip: alles bleibt in `index.html`.
+5. Läuft im Browser und bleibt leicht hostbar (z. B. GitHub Pages).
 6. Eingaben des Kindes sind häufig fehlerhaft – wohlwollend interpretieren
    und nachfragen statt korrigieren.
 

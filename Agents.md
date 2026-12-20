@@ -3,18 +3,27 @@
 ## Projekt
 
 Sandbox-Experiment: Kinder arbeiten beaufsichtigt mit KI an einem Browsergame
-(siehe README.md). Das Spiel heißt **„Box – Das Würfels-Abenteuer"**, lebt
-komplett in **einer einzigen Datei `index.html`** und ist vollständig spielbar
-(Level 1 + Level 2). Aktueller Stand: `docs/Spielstand.md`.
+(siehe README.md). Das Spiel heißt **„Box – Das Würfels-Abenteuer"** und ist
+vollständig spielbar (Level 1 + Level 2). Aktueller Stand:
+`docs/Spielstand.md`.
+
+## Technische Architektur
+
+Das **AI-Agent ist für die technische Architektur verantwortlich.** Das
+frühere Single-File-Prinzip (alles in `index.html`) ist **aufgehoben** –
+Dateien und Struktur dürfen bei Bedarf aufgeteilt/erweitert werden
+(JS-Module, Assets, Build-Tools). Dabei gelten weiterhin zwei Vorgaben:
+
+1. **Läuft im Browser** – ohne Server-Zwang startklar.
+2. **Leicht hostbar** – später ohne Aufwand als z. B. GitHub Pages
+   veröffentlichen (statische Dateien, relative Pfade, kein Backend nötig).
 
 ## Harte Regeln
 
 1. **Code auf Englisch** — Bezeichner, Kommentare, Commit-Messages.
    **Spieltext auf Deutsch** — Toasts, Titel, HUD, Dialoge (inkl. Umlauten).
 2. **Docs und Specs auf Deutsch** (`docs/`).
-3. **Single-File-Prinzip**: keine externen Bibliotheken, kein Build-Schritt,
-   keine Netzwerkanfragen. Alles bleibt in `index.html`.
-4. Bestehenden Stil beibehalten: Abschnitte sind mit
+3. Bestehenden Stil beibehalten, wo vorhanden: Abschnitte sind mit
    `/* ---------------- ... ---------------- */` kommentiert; neuen Code an
    der passenden Stelle einfügen statt irgendwo neues anzuhängen.
 
