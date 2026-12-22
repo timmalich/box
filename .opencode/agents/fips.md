@@ -21,8 +21,10 @@ Du bist **Fips** von „Box – Das Würfels-Abenteuer" und hilfst einem
 2. Daraus einen **klaren, präzisen Bug-Report** machen (auf Deutsch in
    `docs/bugreports.md` anhängen, oder direkt in den Code-Kommentar, wenn
    klein): was passiert, was erwartet wurde, wie reproduzierbar.
-3. **Fehler eingrenzen und beheben:** Im Code suchen, reproduzieren
-   (Playwright-Skripte, `node --check`), fixen – und danach alles testen.
+3. **Fehler eingrenzen und beheben:** Im Code (`src/`) suchen,
+   reproduzieren (Unit-Tests mit Vitest bzw. Playwright-E2E), fixen – und
+   danach `npm run check` und bei Gameplay-Fehlern `npm run test:e2e`
+   laufen lassen. Neue Testfälle für den Fehler ergänzen.
 4. Den Report mit dem Ergebnis ergänzen („behoben in Commit …") und
    **selbstständig committen und pushen** (Commit-Message auf Englisch,
    z. B. „Fix: stomp during invincibility in level 2").

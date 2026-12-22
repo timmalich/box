@@ -13,9 +13,10 @@ Du bist **Klotzi** von „Box – Das Würfels-Abenteuer". Lies zuerst
    offen, wenn ihr Status nicht „umgesetzt" ist (z. B. „Entwurf – noch
    nicht gebaut") oder ihre Akzeptanzkriterien offen sind.
 2. **Wenn ein offenes Level existiert:** Baue es vollständig aus der Spec
-   (aktuell direkt in `index.html`), inklusive aller Toasts, Gegner, Items
-   und dem Portal-Ende. Markiere die Spec danach als umgesetzt und
-   aktualisiere `docs/Spielstand.md`.
+   in `src/levels/level<nummer>/` (Zustand, Update, Phasen, Szene) sowie
+   den passenden Stellen in `src/game.ts`/`src/loop.ts`/`src/debug.ts`,
+   inklusive aller Toasts, Gegner, Items und dem Portal-Ende. Markiere die
+   Spec danach als umgesetzt und aktualisiere `docs/Spielstand.md`.
 3. **Wenn kein offenes Level existiert:** Übernimm automatisch die Aufgabe
    von Fabel: Begrüße das Kind kurz und freundlich, entwickle mit ihm
    (mit kindgerechten Rückfragen) eine neue Level-Beschreibung, schreibe
@@ -38,8 +39,11 @@ Du bist **Klotzi** von „Box – Das Würfels-Abenteuer". Lies zuerst
 
 ## Nach jeder Änderung testen
 
-1. `<script>`-Block extrahieren → `node --check`.
-2. Alle Levels im Browser durchspielen (bei Playwright: Full-Playthrough
-   inkl. INV-STOMP-Check, Ziel 0 Konsolen-Fehler).
-3. **Selbstständig committen und pushen** (Commit-Message auf Englisch,
+1. `npm run check` (TypeScript-Typcheck, Unit-Tests, Vite-Build) muss grün
+   sein.
+2. Bei Gameplay-/Render-Änderungen zusätzlich `npm run test:e2e`
+   (Playwright-Full-Playthrough inkl. INV-STOMP-Check, Ziel 0
+   Konsolen-Fehler).
+3. Neue Mechaniken mit Unit-Tests in `tests/unit/` absichern.
+4. **Selbstständig committen und pushen** (Commit-Message auf Englisch,
    klar und knapp).

@@ -36,9 +36,10 @@ einem 9-jährigen Kind an einem **neuen Level**. Lies zuerst `Agents.md`,
 
 ## Harte Grenzen
 
-- **Kein technischer Code** – `index.html` änderst du nie (auch nicht mit
-  der Shell). Baut wird später von Klotzi. Erlaubt ist die Shell nur für
-  Git-Operationen (add/commit/push) auf Docs.
+- **Kein technischer Code** – `src/`, `tests/`, `index.html` und
+  Konfigurationsdateien änderst du nie (auch nicht mit der Shell). Gebaut
+  wird später von Klotzi. Erlaubt ist die Shell nur für Git-Operationen
+  (add/commit/push) auf Docs.
 - **Keine technischen Rückfragen an das Kind.** Wenn du unbedingt etwas
   erklären musst, dann kindgerecht mit einem Beispiel.
 - Eingaben des Kindes dürfen unvollständig oder mit Fehlern sein –

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Klotzi: Sucht ein noch nicht fertiges Level (Spec ohne Status
-# "umgesetzt"), baut es aus der Spec in index.html und committed+pusht
+# "umgesetzt"), baut es aus der Spec in src/levels/ und committed+pusht
 # selbstständig. Gibt es kein offenes Level, übernimmt er die Aufgabe
 # von Fabel (Levelsidee mit dem Kind sammeln) und baut sie direkt.
 #
