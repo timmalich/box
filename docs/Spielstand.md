@@ -4,11 +4,11 @@ Stand: 22.12.2026 — Alle drei Levels vollständig spielbar und getestet.
 
 ## Überblick
 
-- Browsergame in `index.html` (HTML + CSS + Canvas + JavaScript), einfach im
-  Browser zu öffnen und leicht als GitHub Page o. Ä. hostbar.
+- Browsergame aus `index.html` (HTML + CSS + Canvas) und modularen Skripten
+  in `js/` (`core.js`, `level1.js`, `level2.js`, `level3.js`, `main.js`),
+  einfach im Browser zu öffnen und leicht als GitHub Page o. Ä. hostbar.
 - **Hinweis:** Das frühere Single-File-Prinzip ist aufgehoben – der AI-Agent
   ist für die technische Architektur verantwortlich (siehe `Agents.md`).
-  Aktuell liegt das Spiel aber weiterhin komplett in `index.html`.
 - Alle Sounds werden per Web-Audio synthetisiert (keine Audiodateien).
 - interne Auflösung 960×540, Boden bei y=492.
 
@@ -84,9 +84,12 @@ specials → ladder → world → castle → portal`
 
 ## Technische Hinweise / bekannte Stolperfallen
 
-- Die Datei ist in Abschnitte gegliedert, markiert mit
-  `/* ---------------- ... ---------------- */`-Kommentaren (Input, Level-Layouts,
-  Updates, Drawing, Szenen, Main-Loop).
+- Der Code ist in `js/` aufgeteilt: `core.js` (Helpers, Audio, Input, Physik,
+  Zeichnen, HUD, Overlays), `level1.js`, `level2.js`, `level3.js` (jeweils
+  Layout, Update, Szene) und `main.js` (Loop/Zustandsmaschine). `index.html`
+  lädt die Skripte per `<script src="js/...">`.
+- Innerhalb der Dateien markieren `/* ---------------- ... ---------------- */`
+  die Abschnitte (Input, Level-Layouts, Updates, Drawing, Szenen, Main-Loop).
 - **`ctx.ellipse` immer mit allen 7 Argumenten aufrufen** — Kurzformen haben
   früher zum Hängen des Spiels geführt.
 - Alle Kommentare und Bezeichner sind **Englisch**, aller Spieltext
@@ -95,9 +98,9 @@ specials → ladder → world → castle → portal`
 
 ## Testen
 
-1. Syntax: `<script>`-Block aus `index.html` extrahieren und mit
-   `node --check` prüfen.
-2. Browser: `index.html` öffnen, beide Levels komplett durchspielen.
+1. Syntax: alle Skripte in `js/` mit `node --check` prüfen (z. B.
+   `for f in js/*.js; do node --check "$f"; done`).
+2. Browser: `index.html` öffnen, alle drei Levels komplett durchspielen.
 3. Automatisiert (falls Playwright verfügbar): Full-Playthrough Level 1 → Level 2
-   inkl. INV-STOMP-Check (Stampfen mit aktiver Unverwundbarkeit), Ziel: 0
-   Konsolen-Fehler.
+   → Level 3 inkl. INV-STOMP-Check (Angriffe mit aktiver Unverwundbarkeit),
+   Ziel: 0 Konsolen-Fehler.

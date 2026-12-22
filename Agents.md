@@ -4,7 +4,7 @@
 
 Sandbox-Experiment: Kinder arbeiten beaufsichtigt mit KI an einem Browsergame
 (siehe README.md). Das Spiel heißt **„Box – Das Würfels-Abenteuer"** und ist
-vollständig spielbar (Level 1 + Level 2). Aktueller Stand:
+vollständig spielbar (Level 1, Level 2 und Level 3). Aktueller Stand:
 `docs/Spielstand.md`.
 
 ## Technische Architektur
@@ -29,15 +29,16 @@ Dateien und Struktur dürfen bei Bedarf aufgeteilt/erweitert werden
 
 ## Arbeiten am Spiel
 
-- `index.html` direkt bearbeiten (keil Dateigröße ~1100 Zeilen, gut
-  überschaubar). Struktur: Input → Globale Zustände → Level-Layouts →
-  Level-Updates → Gegner/Phasen → Zeichnen (Box, Schleim, Truhe, Szenen) →
-  Main-Loop.
+- `index.html` enthält Markup/CSS und lädt die Skripte in `js/` per
+  `<script src="js/...">`: `core.js` (Helpers, Audio, Input, Physik, Zeichnen,
+  HUD, Overlays), `level1.js`, `level2.js`, `level3.js` (je Layout, Update,
+  Szene) und `main.js` (Main-Loop/Zustandsmaschine).
+- Neuen Code im passenden `js/`-Modul an der richtigen Stelle einfügen.
 - Nach jeder Änderung prüfen:
-  1. `<script>`-Block extrahieren → `node --check` (Syntax).
-  2. Im Browser öffnen und beide Levels durchspielen.
-  3. Falls Playwright verfügbar: Full-Playthrough-Skript mit INV-STOMP-Check
-     (Stampfen während Unverwundbarkeit) — Ziel: 0 Konsolen-Fehler.
+  1. `js/*.js` mit `node --check` prüfen (Syntax).
+  2. Im Browser öffnen und alle drei Levels durchspielen.
+  3. Falls Playwright verfügbar: Full-Playthrough-Skript inkl. INV-STOMP-Check
+     (Angriffe während Unverwundbarkeit) — Ziel: 0 Konsolen-Fehler.
 
 ## Bekannte Stolperfallen
 
