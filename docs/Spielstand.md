@@ -1,6 +1,6 @@
 # Spielstand: Box – Das Würfels-Abenteuer
 
-Stand: 20.12.2026 — Spiel vollständig spielbar, beide Levels getestet.
+Stand: 22.12.2026 — Alle drei Levels vollständig spielbar und getestet.
 
 ## Überblick
 
@@ -32,16 +32,46 @@ Phasen: `jump → ladder → sword → tree → chest → fight → portal → d
 - Schwert aufnehmen, damit den Baum fällen (Leertaste).
 - Ninja-Truhe öffnet sich → **Ninja-Box** (scale 1.0, ninja).
 - Kampfwelle: Schleime per Stampfen einfangen (kidnap), Schwert-Treffer möglich.
-- Portal → Ende.
+- Portal → Level 3.
+
+## Level 3 – Die Jing-Jang-Box und die grüne Welt
+
+Drei Bereiche, Phasen-Kette:
+`heart → punch → house → sleep → cry → rescue → caveIn → chests → jjang →
+specials → ladder → world → castle → portal`
+
+**Bereich 1 – Daheim (Haus & Rettung):**
+1. Herz auf dem Sockel → Box hat fortan 4 Leben (HUD zeigt bis zu 5 Herzen).
+2. Wütender Schleimball schlägt (Nahkampf, schießt nicht) → besiegen.
+3. Haus: Box geht hinein, schläft kurz.
+4. „Hilfe!"-Schrei + Herz → 5 Leben.
+5. Schleime halten einen anderen Box gefangen → alle besiegen → Befreiung.
+6. Große Höhle erscheint → hineingehen.
+
+**Bereich 2 – Die Höhle:**
+- Zwei Truhen: **30 Ninja-Wurfsterne** (Fernkampf mit **X**) und
+  **Wiederbelebungstotem** (einmalige Rettung bei 0 Leben → zurück auf 2 Leben).
+- Der Ausgang wird durch einen Lichtwall versperrt.
+- **Jing-Jang-Box** gefangen: **10 Treffer** befreien ihn.
+- Seine Hilfe: **10 besondere Schleime mit 2 HP** erscheinen; Jing-Jang
+  schießt alle 120 Frames hilfsweise mit. Danach erscheint die Leiter nach oben.
+
+**Bereich 3 – Die grüne Welt:**
+- Viele Bäume, Büsche, Tiere und andere Boxen.
+- **Hunger** steigt → Toast → Apfel vom Baum pflücken (Leertaste) → neues Herz.
+- Dunkles Schloss → 3 eilende Schleime.
+- **Box-Händler**: 100 Münzen („Damit kann man Sachen kaufen.") → er geht,
+  ein **neues Portal** erscheint → Sieg-Bildschirm (R = von vorn).
 
 ## Mechaniken
 
 - **Angriffe funktionieren auch während des Unverwundbarkeits-Blinkens**
-  (`b.inv > 0`): Stampfen/Kidnap und Schwert sind nicht durch `inv` geschützt —
-  nur der Schadens-Taken-Zweig ist durch `if(b.inv<=0)` abgesichert.
-- 3 Leben (Herzanzeige).
+  (`b.inv > 0`): Stampfen/Kidnap, Schwert und Wurfsterne sind nicht durch
+  `inv` geschützt — nur der Schadens-Taken-Zweig ist durch `if(b.inv<=0)`
+  abgesichert.
+- 3 Leben (Herzanzeige); Level 3 erlaubt bis zu **5 Herzen**.
 - Plattformen sind one-way (nur von oben landbar), Leitern zum Klettern.
-- Leertaste ist in beiden Levels gleichzeitig Aktion **und** Sprung.
+- Leertaste ist in allen Levels gleichzeitig Aktion **und** Sprung.
 
 ## Steuerung
 
@@ -50,6 +80,7 @@ Phasen: `jump → ladder → sword → tree → chest → fight → portal → d
 | ← / → | Laufen |
 | ↑ / ↓ | Klettern an Leitern |
 | Leertaste oder ↑ | Springen, Aktion (Truhe, Schwert, Baum, Kampfwelle), Schwert-Angriff |
+| X | Ninja-Wurfstern werfen (nur Level 3, nur wenn Sterne vorhanden) |
 
 ## Technische Hinweise / bekannte Stolperfallen
 
